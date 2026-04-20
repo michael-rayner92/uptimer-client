@@ -2,26 +2,45 @@
   "name": "uptimer-client",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --turbo",
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
   },
+  "engines": {
+    "node": ">=20.x"
+  },
   "dependencies": {
+    "@apollo/client": "^3.10.8",
+    "@types/lodash": "^4.17.21",
+    "apollo3-cache-persist": "^0.15.0",
+    "chart.js": "^4.5.1",
+    "clsx": "^2.1.1",
+    "dayjs": "^1.11.19",
+    "firebase": "^12.3.0",
+    "graphql": "^16.11.0",
+    "graphql-ws": "^6.0.6",
+    "lodash": "^4.17.21",
+    "next": "15.5.3",
     "react": "19.1.0",
+    "react-chartjs-2": "^5.3.1",
     "react-dom": "19.1.0",
-    "next": "15.5.3"
+    "react-icons": "^5.5.0",
+    "react-toastify": "^11.0.5",
+    "sharp": "^0.34.4",
+    "zod": "^3.23.8"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@eslint/eslintrc": "^3",
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4",
     "eslint": "^9",
     "eslint-config-next": "15.5.3",
-    "@eslint/eslintrc": "^3"
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }
